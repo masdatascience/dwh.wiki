@@ -48,35 +48,35 @@ En este punto se visualiza la configuración del servidor de RDS
 
 
  
-## Conenctemonos a la nueva base de datos
+## Paso 3: Conectemonos a la nueva base de datos
+
+### a. Generemos la conexión en nuestro manejador de base de datos
+
+* **Tipo de servidor:** Seleccione motor de base de datos.
+* **Nombre de host:** copie y pegue el nombre del host desde la consola de Amazon RDS
+Por ejemplo, el nombre del servidor debería ser similar a  mi_instancia.us-east-1.rds.amazonaws.com,1433.
+* **Nombre de usuario:** Escriba el nombre de usuario que ha creado para la base de datos de Amazon RDS.   
+* **Contraseña:** Introduzca la contraseña que ha utilizado al crear la base de datos de Amazon RDS. 
+
+Y listo conectese
+
+![](https://github.com/masdatascience/pbi/blob/master/paso4a.png?raw=true)
 
 
-Tipo de servidor: Seleccione motor de base de datos.
-Nombre de host: copie y pegue el nombre del host desde la consola de Amazon RDS, como se muestra en la captura de pantalla ubicada a la derecha. A continuación, reemplace los dos puntos entre el DNS y el número de puerto por una coma. Por ejemplo, el nombre del servidor debería ser similar a  sample-instance.cg034hpkmmjt.us-east-1.rds.amazonaws.com,1433.
-Nombre de usuario: Escriba el nombre de usuario que ha creado para la base de datos de Amazon RDS.  Nuestro ejemplo es "masterUsername".
-Contraseña: Introduzca la contraseña que ha utilizado al crear la base de datos de Amazon RDS. 
-Haga clic en Connect.
+### b. Conectado en la base de datos 
+Ya en este momento puede hacer su magia. 
 
+
+## Paso 4: Eliminar la  base de datos
+Si se requiere se puede eliminar la base de datos siguiendo los siguientes pasos 
+
+### a. Ingresar a la consola de Amazon RDS 
+Vuelva a la consola de Amazon RDS.  Seleccione Instance Actions y haga clic en Delete del menú desplegable.
+![](https://github.com/masdatascience/pbi/blob/master/paso5a.png?raw=true)
  
-
- ms-sql-14a
-(Haga clic para ampliar).
-b. Ya se ha conectado a la base de datos. En SQL Server Management Studio, verá varios objetos de esquema disponibles en la base de datos. Ya puede comenzar a crear tablas, introducir datos y realizar consultas.
-
- ms-sql-15
-(Haga clic para ampliar).
-Paso 5: Eliminar la instancia de base de datos
-Puede eliminar con facilidad la instancia de base de datos Microsoft SQL Server desde la consola de Amazon RDS. De hecho, se recomienda eliminar las instancias que ya no utilice para que no le sigan cobrando por ellas.
-a. Vuelva a la consola de Amazon RDS.  Seleccione Instance Actions y haga clic en Delete del menú desplegable.
-
  
+### b. Elimine la base de datos 
+Se le pedirá que cree una última snapshot. Para este ejemplo, seleccione No en el menú desplegable, marque la casilla de aceptación y haga clic en Delete. 
+Esto puede tomar varios minutos, asi como cuando se genero la base de datos. 
 
- ms-sql-17
-(Haga clic para ampliar).
-
-b. Se le pedirá que cree una última snapshot. Para este ejemplo, seleccione No en el menú desplegable, marque la casilla de aceptación y haga clic en Delete.
-
-    Nota: La eliminación de la instancia de base de datos puede tardar unos minutos.
-
- rds-21-deleteInstance
-
+![](https://github.com/masdatascience/pbi/blob/master/paso5a.png?raw=true)
